@@ -1,0 +1,147 @@
+.qo {
+    position: absolute;
+    top: 5px;
+    right: 800px;
+
+
+}
+
+
+
+
+
+.container {
+    background-color: #ff6600ab;
+    border-radius: 20px;
+    border: 2px solid black;
+    text-shadow: 2px 2px 4px #ffd930d3;
+    border-color: #f03333;
+
+
+
+
+}
+
+
+input {
+    background: #999999;
+    font-size: 30px;
+    border: 2px solid #f03333;
+    border-radius: 10px;
+    position: absolute;
+    top: 30px;
+    right: 100px;
+    color: #000000;
+    text-align: center;
+    text-shadow: 2px 3px 5px #71f556;
+    transform: 0.3s;
+}
+
+input:hover {
+
+    background: #ffffff;
+}
+
+.vo {
+
+    background-image: url(images.jfif);
+    background-color: #999999;
+    height: 300px;
+    background-size: cover;
+    background-position: center;
+    border: 2px solid black;
+    border-radius: 20px;
+    transition: 0.3s ease;
+}
+
+.vo:hover {
+    background-color: #000000;
+    border-color: #ff0000;
+
+}
+
+.container:hover {
+    background-color: #ff0000;
+    border-color: #000000;
+}
+
+.op {
+    background-color: #4d01ff;
+    color: rgb(255, 255, 255);
+    border: 2px solid black;
+    border-radius: 10px;
+    font-size: 40px;
+    position: absolute;
+    top: 250px;
+    right: 800px;
+    box-shadow: 2px 2px 4px #000000;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+
+button:hover {
+    background-color: #1bffd9;
+    color: #ffffff;
+    box-shadow: 4px 4px 8px #71f556;
+}
+
+
+.fot {
+    position: absolute;
+    top: 20px;
+    right: 10px;
+}
+
+.for-card {
+
+    width: 300px;
+    float: inline-end;
+    background: #bdbdbd;
+    border-radius: 10px;
+    border: 2px solid #ff6e6e;
+    margin: 50px;
+    padding: 50px;
+    text-align: center;
+    transition: 0.3 ease;
+    gap: 10px;
+    padding: 20px;
+
+
+}
+
+.for-card:hover {
+    background: #ff8800;
+    box-shadow: #f03333;
+    border-color: #999999;
+
+}
+
+.g {
+    text-align: center;
+    border: 10px solid #71f556;
+    border-radius: 20px;
+}
+
+.k {
+    font-size: 30px;
+    background: #4d01ff;
+    color: #ff9100;
+    border: 2px solid #ff6e6e;
+    border-radius: 10px;
+    cursor: pointer;
+
+}
+
+span {
+    font-size: 30px;
+    font-weight: bold;
+}
+
+.car {
+    color: #ff0000;
+}
+
+.book {
+    text-decoration: line-through;
+}
